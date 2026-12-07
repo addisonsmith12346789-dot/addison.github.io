@@ -1,78 +1,63 @@
-
+/* Haunted Virginia shared site styles */
+:root {
+  color-scheme: light;
+  --ink: #262220;
+  --plum: #241f2f;
+  --plum-light: #3d304d;
+  --rust: #a05235;
+  --paper: #f4f1eb;
+  --paper-dark: #ebe5dc;
+}
+* { box-sizing: border-box; }
 body {
   margin: 0;
   font-family: Georgia, serif;
-  background-color: #f4f1eb;
-  color: #262220;
+  background-color: var(--paper);
+  color: var(--ink);
   line-height: 1.6;
 }
-
 header {
-  background-color: #241f2f;
+  background-color: var(--plum);
   color: white;
-  padding: 20px;
+  padding: 20px max(20px, calc((100% - 1000px) / 2));
 }
-
-header h1 {
-  margin: 0 0 10px 0;
-  font-size: 2.5rem;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-right: 20px;
-  font-size: 1rem;
-}
-
-nav a:hover {
-  color: #a05235;
-}
-
-main {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 40px 20px;
-}
-
-h2 {
-  color: #3d304d;
-  font-size: 1.75rem;
-  margin-bottom: 8px;
-}
-
-p {
-  margin-bottom: 32px;
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 20px;
-}
-
-th,
-td {
-  border: 1px solid #a05235;
-  padding: 0.75rem;
-  text-align: left;
-}
-
-th {
-  background-color: #3d304d;
-  color: white;
-}
-
-tr:nth-child(even) {
-  background-color: #ebe5dc;
-}
-
-footer {
-  text-align: center;
-  color: #666666;
-  padding: 20px;
-}
-
-footer p {
-  margin-bottom: 0;
+header h1 { margin: 0 0 10px; font-size: 2.5rem; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+nav a { color: white; text-decoration: none; font-size: 1rem; padding: 4px 0; }
+nav a:hover, nav a:focus-visible { color: #e6b49f; text-decoration: underline; }
+nav a[aria-current="page"] { color: #e6b49f; font-weight: bold; text-decoration: underline; text-underline-offset: 5px; }
+main { max-width: 900px; margin: 0 auto; padding: 40px 24px; min-height: 60vh; }
+h2 { color: var(--plum-light); font-size: 1.75rem; line-height: 1.25; margin: 0 0 14px; }
+main h2:not(:first-child) { margin-top: 32px; }
+p { margin: 0 0 20px; }
+a { color: #713b28; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #c16543; outline-offset: 3px; }
+ul { padding-left: 1.4rem; }
+li { margin-bottom: 8px; }
+table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+caption { text-align: left; font-weight: bold; margin-bottom: 8px; }
+th, td { border: 1px solid var(--rust); padding: 0.75rem; text-align: left; }
+th { background-color: var(--plum-light); color: white; }
+tbody tr:nth-child(even) { background-color: var(--paper-dark); }
+.media-placeholder { border: 2px dashed var(--rust); background: var(--paper-dark); padding: 28px; margin: 16px 0; }
+.media-placeholder p { margin: 0; }
+.media-credit, .form-note { font-size: 0.95rem; color: #514b48; }
+form { max-width: 620px; }
+.form-field { margin: 0 0 18px; }
+label { display: block; font-weight: bold; margin-bottom: 6px; }
+input, select, textarea { width: 100%; max-width: 100%; padding: 10px; border: 1px solid #777; border-radius: 3px; background: white; color: var(--ink); font: inherit; }
+textarea { resize: vertical; }
+button { background: var(--plum-light); color: white; border: 0; border-radius: 3px; padding: 11px 18px; font: inherit; cursor: pointer; }
+button:hover { background: var(--plum); }
+footer { text-align: center; color: #514b48; padding: 24px 20px; background: var(--paper-dark); }
+footer p { max-width: 900px; margin: 0 auto; }
+@media (max-width: 600px) {
+  header { padding: 18px 16px; }
+  header h1 { font-size: 2rem; }
+  nav { gap: 6px 14px; }
+  nav a { font-size: 0.95rem; }
+  main { padding: 28px 16px; }
+  h2 { font-size: 1.5rem; }
+  table { font-size: 0.9rem; }
+  th, td { padding: 0.5rem; }
 }
