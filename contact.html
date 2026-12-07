@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Haunted Virginia with questions, corrections, or a Virginia history or folklore story to suggest for the site.">
+  <title>Contact | Haunted Virginia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Haunted Virginia</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="work.html">Locations</a>
+      <a href="gallery.html">Gallery &amp; Media</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Contact Haunted Virginia</h2>
+    <p>Have a question, a correction, or a Virginia location with an interesting history or local legend? Use the form below to prepare a message.</p>
+    <form action="mailto:YOUR-EMAIL-ADDRESS@example.com" method="post" enctype="text/plain">
+      <p class="form-note">Before publishing, replace the placeholder email address in the form with an address you check. This basic mailto form depends on the visitor having an email application configured.</p>
+      <div class="form-field">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="form-field">
+        <label for="email">Your email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="form-field">
+        <label for="topic">Message topic</label>
+        <select id="topic" name="topic">
+          <option value="question">General question</option>
+          <option value="location">Suggest a location</option>
+          <option value="correction">Correction or feedback</option>
+          <option value="story">Share a local story</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+      </div>
+      <button type="submit">Prepare message</button>
+    </form>
+  </main>
+  <footer><p>&copy; 2026 Haunted Virginia. Stories and reports are presented as folklore and are not claims of verified paranormal activity.</p></footer>
+</body>
+</html>
