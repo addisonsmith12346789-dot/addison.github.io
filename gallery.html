@@ -14,6 +14,14 @@
       border: 0;
       border-radius: 8px;
     }
+    .gallery-image {
+      display: block;
+      width: 100%;
+      max-height: 520px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin: 18px 0 8px;
+    }
   </style>
 </head>
 <body>
@@ -30,6 +38,15 @@
   <main>
     <h2>Gallery &amp; Media</h2>
     <p>Virginia's historic buildings, landscapes, and battlefields help bring local legends to life. This gallery includes atmospheric media that complements the stories and places featured on Haunted Virginia.</p>
+
+    <section aria-labelledby="gallery-photo">
+      <h3 id="gallery-photo">A Quiet, Mysterious Landscape</h3>
+      <img class="gallery-image"
+           src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&amp;q=80"
+           alt="A misty, atmospheric natural landscape that evokes the mystery of Virginia's haunted places"
+           loading="lazy">
+      <p class="media-credit">Photograph: Unsplash.</p>
+    </section>
 
     <section aria-labelledby="cemetery-video">
       <h3 id="cemetery-video">A Glimpse Into the Unexplained</h3>
